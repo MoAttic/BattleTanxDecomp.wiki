@@ -1,0 +1,29 @@
+<!-- cakeunbake:generated, do not edit by hand -->
+
+[Prev](include--span_1000--code_800e5328) | [Up](Home) | [Next](include--span_1000--code_80107b44)
+
+# code_800e9538
+
+Source: `include/span_1000/code_800e9538.h`
+
+## Data
+
+### struct ResetState
+
+```c
+struct ResetState
+```
+
+No docblock yet.
+
+## Functions
+
+None.
+
+---
+
+## Related
+
+- Uses: none
+- Used By: [sys_80076000](include--game--sys_80076000), [ai_context_init](src--game--sys_80076000--ai_context_init), [ai_health](src--game--sys_80076000--ai_health), [ai_max_health](src--game--sys_80076000--ai_max_health), [ai_objective](src--game--sys_80076000--ai_objective), [ai_op_context_routine](src--game--sys_80076000--ai_op_context_routine), [ai_op_flag_player](src--game--sys_80076000--ai_op_flag_player), [ai_op_unit_routine](src--game--sys_80076000--ai_op_unit_routine), [ai_pairings](src--game--sys_80076000--ai_pairings), [ai_param_stack_reset](src--game--sys_80076000--ai_param_stack_reset), [ai_parameters](src--game--sys_80076000--ai_parameters), [ai_player_dispatch](src--game--sys_80076000--ai_player_dispatch), [ai_queue_run](src--game--sys_80076000--ai_queue_run), [ai_rule_ops](src--game--sys_80076000--ai_rule_ops), [ai_score_elapsed](src--game--sys_80076000--ai_score_elapsed), [ai_score_linked_player](src--game--sys_80076000--ai_score_linked_player), [ai_score_member_kind](src--game--sys_80076000--ai_score_member_kind), [ai_score_objective_high](src--game--sys_80076000--ai_score_objective_high), [ai_score_objective_low](src--game--sys_80076000--ai_score_objective_low), [ai_score_unit_check](src--game--sys_80076000--ai_score_unit_check), [ai_score_unit_kind](src--game--sys_80076000--ai_score_unit_kind), [ai_score_visibility](src--game--sys_80076000--ai_score_visibility), [ai_status](src--game--sys_80076000--ai_status), [arith_decode](src--game--sys_80076000--arith_decode), [audio_synth_init](src--game--sys_80076000--audio_synth_init), [camera_effect_mode](src--game--sys_80076000--camera_effect_mode), [camera_view](src--game--sys_80076000--camera_view), [controller_buttons_held](src--game--sys_80076000--controller_buttons_held), [controller_setup_screen](src--game--sys_80076000--controller_setup_screen), [controller_system](src--game--sys_80076000--controller_system), [credits_screen_state](src--game--sys_80076000--credits_screen_state), [digit_screen](src--game--sys_80076000--digit_screen), [effect_child_release](src--game--sys_80076000--effect_child_release), [effect_contact](src--game--sys_80076000--effect_contact), [effect_debris_burst](src--game--sys_80076000--effect_debris_burst), [effect_gate_events](src--game--sys_80076000--effect_gate_events), [effect_gate_kind21](src--game--sys_80076000--effect_gate_kind21), [effect_grenade](src--game--sys_80076000--effect_grenade), [effect_kind06](src--game--sys_80076000--effect_kind06), [effect_kind10](src--game--sys_80076000--effect_kind10), [effect_kind2d_lines](src--game--sys_80076000--effect_kind2d_lines), [effect_profile39](src--game--sys_80076000--effect_profile39), [effect_profile40](src--game--sys_80076000--effect_profile40), [effect_profile41](src--game--sys_80076000--effect_profile41), [effect_profile42](src--game--sys_80076000--effect_profile42), [effect_profile_sprite](src--game--sys_80076000--effect_profile_sprite), [effect_slot_lists](src--game--sys_80076000--effect_slot_lists), [effect_wall](src--game--sys_80076000--effect_wall), [frame_commands](src--game--sys_80076000--frame_commands), [frame_matrix_lists](src--game--sys_80076000--frame_matrix_lists), [frame_submit](src--game--sys_80076000--frame_submit), [frame_system_init](src--game--sys_80076000--frame_system_init), [hud_level_results](src--game--sys_80076000--hud_level_results), [image_screen_four](src--game--sys_80076000--image_screen_four), [image_screen_one](src--game--sys_80076000--image_screen_one), [impact_marker](src--game--sys_80076000--impact_marker), [index_screen](src--game--sys_80076000--index_screen), [intro_screen_run](src--game--sys_80076000--intro_screen_run), [legal_screen_state](src--game--sys_80076000--legal_screen_state), [matrix_rotate_axis](src--game--sys_80076000--matrix_rotate_axis), [matrix_transform](src--game--sys_80076000--matrix_transform), [menu_scenes](src--game--sys_80076000--menu_scenes), [mesh_edges](src--game--sys_80076000--mesh_edges), [model_vertex_blend](src--game--sys_80076000--model_vertex_blend), [path_history](src--game--sys_80076000--path_history), [path_tree](src--game--sys_80076000--path_tree), [pickup_effect](src--game--sys_80076000--pickup_effect), [player_records](src--game--sys_80076000--player_records), [save_screen](src--game--sys_80076000--save_screen), [scene_visibility](src--game--sys_80076000--scene_visibility), [screen_transition](src--game--sys_80076000--screen_transition), [shot_effect](src--game--sys_80076000--shot_effect), [sound_player_select](src--game--sys_80076000--sound_player_select), [spatial_grid](src--game--sys_80076000--spatial_grid), [squad_routes](src--game--sys_80076000--squad_routes), [team_ref_counts](src--game--sys_80076000--team_ref_counts), [text_draw_lines_centered](src--game--sys_80076000--text_draw_lines_centered), [unit_ai_state](src--game--sys_80076000--unit_ai_state), [unit_damage_events](src--game--sys_80076000--unit_damage_events), [unit_drive_steering](src--game--sys_80076000--unit_drive_steering), [unit_heading](src--game--sys_80076000--unit_heading), [unit_heading_errors](src--game--sys_80076000--unit_heading_errors), [unit_motion_damage](src--game--sys_80076000--unit_motion_damage), [unit_nearest_search](src--game--sys_80076000--unit_nearest_search), [unit_sound_stop](src--game--sys_80076000--unit_sound_stop), [vector_distance](src--game--sys_80076000--vector_distance), [warning_screen_state](src--game--sys_80076000--warning_screen_state)
+- Related Blobs: none
