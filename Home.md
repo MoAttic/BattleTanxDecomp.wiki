@@ -171,7 +171,7 @@
     - [effect_gate_events](src--game--sys_80076000--effect_gate_events): 1 type, 18 functions
     - [effect_gate_kind21](src--game--sys_80076000--effect_gate_kind21): 0 types, 5 functions
     - [effect_grenade](src--game--sys_80076000--effect_grenade): 0 types, 2 functions
-    - [effect_kind06](src--game--sys_80076000--effect_kind06): 2 types, 9 functions
+    - [effect_kind06](src--game--sys_80076000--effect_kind06): 6 types, 9 functions
     - [effect_kind10](src--game--sys_80076000--effect_kind10): 0 types, 13 functions
     - [effect_kind1b_target](src--game--sys_80076000--effect_kind1b_target): 5 types, 13 functions
     - [effect_kind1d_marker](src--game--sys_80076000--effect_kind1d_marker): 1 type, 12 functions
