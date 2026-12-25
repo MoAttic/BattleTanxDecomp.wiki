@@ -336,6 +336,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_player](include--shared--bt_player), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470), [bt_unit](include--shared--bt_unit), [code_80097038](include--span_1000--code_80097038)
+- Uses: [abi](include--PR--abi), [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_player](include--shared--bt_player), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470), [bt_unit](include--shared--bt_unit), [code_80097038](include--span_1000--code_80097038)
 - Used By: none
 - Related Blobs: none

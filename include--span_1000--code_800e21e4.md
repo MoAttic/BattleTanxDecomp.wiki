@@ -32,6 +32,6 @@ None.
 
 ## Related
 
-- Uses: [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60)
+- Uses: [abi](include--PR--abi), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60)
 - Used By: [ai_objective](src--game--sys_80076000--ai_objective), [ai_op_context_routine](src--game--sys_80076000--ai_op_context_routine), [ai_pairings](src--game--sys_80076000--ai_pairings), [ai_score_unit_kind](src--game--sys_80076000--ai_score_unit_kind), [object_link](src--game--sys_80076000--object_link), [unit_ai_state](src--game--sys_80076000--unit_ai_state), [unit_drive_steering](src--game--sys_80076000--unit_drive_steering)
 - Related Blobs: none

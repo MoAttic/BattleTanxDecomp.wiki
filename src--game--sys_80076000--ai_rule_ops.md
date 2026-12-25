@@ -920,6 +920,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_records](include--shared--bt_records), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60), [code_800e9538](include--span_1000--code_800e9538)
+- Uses: [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_records](include--shared--bt_records), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60), [code_800e9538](include--span_1000--code_800e9538)
 - Used By: none
 - Related Blobs: none

@@ -24,6 +24,6 @@ None.
 
 ## Related
 
-- Uses: none
+- Uses: [abi](include--PR--abi)
 - Used By: [ai_pairings](src--game--sys_80076000--ai_pairings)
 - Related Blobs: none

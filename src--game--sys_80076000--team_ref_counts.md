@@ -222,6 +222,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_player](include--shared--bt_player), [bt_records](include--shared--bt_records), [bt_span_1000_code_8008b1f0](include--shared--bt_span_1000_code_8008b1f0), [bt_span_1000_code_8008f248](include--shared--bt_span_1000_code_8008f248), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60), [bt_unit](include--shared--bt_unit), [code_8008f4ec](include--span_1000--code_8008f4ec), [code_800a6864](include--span_1000--code_800a6864), [code_800e9538](include--span_1000--code_800e9538)
+- Uses: [abi](include--PR--abi), [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_player](include--shared--bt_player), [bt_records](include--shared--bt_records), [bt_span_1000_code_8008b1f0](include--shared--bt_span_1000_code_8008b1f0), [bt_span_1000_code_8008f248](include--shared--bt_span_1000_code_8008f248), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60), [bt_unit](include--shared--bt_unit), [code_8008f4ec](include--span_1000--code_8008f4ec), [code_800a6864](include--span_1000--code_800a6864), [code_800e9538](include--span_1000--code_800e9538)
 - Used By: none
 - Related Blobs: none

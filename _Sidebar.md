@@ -44,7 +44,6 @@
     - [bt_callback_control](include--shared--bt_callback_control)
     - [bt_callback_queue](include--shared--bt_callback_queue)
     - [bt_callback_state](include--shared--bt_callback_state)
-    - [bt_callback_word](include--shared--bt_callback_word)
     - [bt_camera](include--shared--bt_camera)
     - [bt_common_types_d507c48987bb](include--shared--bt_common_types_d507c48987bb)
     - [bt_gfx](include--shared--bt_gfx)

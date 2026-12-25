@@ -80,6 +80,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [horizontal_length](include--game--horizontal_length), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_navigation_mesh](include--shared--bt_navigation_mesh), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60), [code_800e9538](include--span_1000--code_800e9538)
+- Uses: [abi](include--PR--abi), [horizontal_length](include--game--horizontal_length), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_navigation_mesh](include--shared--bt_navigation_mesh), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60), [code_800e9538](include--span_1000--code_800e9538)
 - Used By: none
 - Related Blobs: none

@@ -126,6 +126,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_callback_control](include--shared--bt_callback_control), [bt_callback_word](include--shared--bt_callback_word), [bt_navigation_mesh](include--shared--bt_navigation_mesh), [bt_player](include--shared--bt_player), [bt_records](include--shared--bt_records), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470), [bt_unit](include--shared--bt_unit), [code_80097038](include--span_1000--code_80097038), [code_800a27d0](include--span_1000--code_800a27d0), [code_800e9538](include--span_1000--code_800e9538)
+- Uses: [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_callback_control](include--shared--bt_callback_control), [bt_callback_state](include--shared--bt_callback_state), [bt_navigation_mesh](include--shared--bt_navigation_mesh), [bt_player](include--shared--bt_player), [bt_records](include--shared--bt_records), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470), [bt_unit](include--shared--bt_unit), [code_80097038](include--span_1000--code_80097038), [code_800a27d0](include--span_1000--code_800a27d0), [code_800e9538](include--span_1000--code_800e9538)
 - Used By: none
 - Related Blobs: none

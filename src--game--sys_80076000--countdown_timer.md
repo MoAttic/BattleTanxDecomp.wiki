@@ -32,6 +32,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [code_800a27d0](include--span_1000--code_800a27d0)
+- Uses: [abi](include--PR--abi), [code_800a27d0](include--span_1000--code_800a27d0)
 - Used By: none
 - Related Blobs: none

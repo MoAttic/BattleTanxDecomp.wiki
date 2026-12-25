@@ -80,6 +80,6 @@ None.
 
 ## Related
 
-- Uses: [bt_common_types_d507c48987bb](include--shared--bt_common_types_d507c48987bb), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60)
+- Uses: [abi](include--PR--abi), [bt_common_types_d507c48987bb](include--shared--bt_common_types_d507c48987bb), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60)
 - Used By: [game_audio_init](src--game--sys_80076000--game_audio_init), [music_stop](src--game--sys_80076000--music_stop), [sound_player_select](src--game--sys_80076000--sound_player_select), [sound_stop](src--game--sys_80076000--sound_stop)
 - Related Blobs: none

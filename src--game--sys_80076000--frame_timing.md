@@ -158,6 +158,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_player](include--shared--bt_player), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470)
+- Uses: [abi](include--PR--abi), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_player](include--shared--bt_player), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470)
 - Used By: none
 - Related Blobs: none

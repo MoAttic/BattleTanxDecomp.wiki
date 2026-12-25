@@ -32,6 +32,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [sys_80076000](include--game--sys_80076000)
+- Uses: [sys_80076000](include--game--sys_80076000), [code_8007a470](include--span_1000--code_8007a470)
 - Used By: none
 - Related Blobs: none

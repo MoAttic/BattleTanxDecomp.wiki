@@ -142,6 +142,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_ai_team](include--shared--bt_ai_team), [bt_callback_queue](include--shared--bt_callback_queue), [bt_unit](include--shared--bt_unit), [code_800e9538](include--span_1000--code_800e9538)
+- Uses: [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_ai_team](include--shared--bt_ai_team), [bt_callback_queue](include--shared--bt_callback_queue), [bt_unit](include--shared--bt_unit), [code_800e9538](include--span_1000--code_800e9538)
 - Used By: none
 - Related Blobs: none

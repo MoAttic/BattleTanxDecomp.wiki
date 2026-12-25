@@ -40,6 +40,6 @@ None.
 
 ## Related
 
-- Uses: [bt_camera](include--shared--bt_camera)
+- Uses: [abi](include--PR--abi), [bt_camera](include--shared--bt_camera)
 - Used By: [camera_effect_mode](src--game--sys_80076000--camera_effect_mode), [countdown_timer](src--game--sys_80076000--countdown_timer), [effect_kind1b_target](src--game--sys_80076000--effect_kind1b_target), [frame_matrix_lists](src--game--sys_80076000--frame_matrix_lists), [player_camera](src--game--sys_80076000--player_camera), [squad_routes](src--game--sys_80076000--squad_routes), [value_setter](src--game--sys_80076000--value_setter)
 - Related Blobs: none

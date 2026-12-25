@@ -1,6 +1,6 @@
 <!-- cakeunbake:generated, do not edit by hand -->
 
-[Prev](include--shared--bt_callback_word) | [Up](Home) | [Next](include--shared--bt_common_types_d507c48987bb)
+[Prev](include--shared--bt_callback_state) | [Up](Home) | [Next](include--shared--bt_common_types_d507c48987bb)
 
 # bt_camera
 

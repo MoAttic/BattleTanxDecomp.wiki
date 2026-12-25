@@ -32,6 +32,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [sys_80076000](include--game--sys_80076000), [bt_common_types_d507c48987bb](include--shared--bt_common_types_d507c48987bb), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60)
+- Uses: [abi](include--PR--abi), [sys_80076000](include--game--sys_80076000), [bt_common_types_d507c48987bb](include--shared--bt_common_types_d507c48987bb), [bt_span_1000_code_80091a60](include--shared--bt_span_1000_code_80091a60)
 - Used By: none
 - Related Blobs: none

@@ -206,6 +206,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_records](include--shared--bt_records), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470), [bt_span_1000_code_800e21e4](include--shared--bt_span_1000_code_800e21e4), [bt_unit](include--shared--bt_unit), [code_8008f4ec](include--span_1000--code_8008f4ec), [code_80097038](include--span_1000--code_80097038), [code_800dda08](include--span_1000--code_800dda08), [code_800e9538](include--span_1000--code_800e9538)
+- Uses: [abi](include--PR--abi), [ai_commands](include--game--ai_commands), [mapped_data](include--game--mapped_data), [sys_80076000](include--game--sys_80076000), [bt_records](include--shared--bt_records), [bt_span_1000_code_8007a470](include--shared--bt_span_1000_code_8007a470), [bt_span_1000_code_800e21e4](include--shared--bt_span_1000_code_800e21e4), [bt_unit](include--shared--bt_unit), [code_8008f4ec](include--span_1000--code_8008f4ec), [code_80097038](include--span_1000--code_80097038), [code_800dda08](include--span_1000--code_800dda08), [code_800e9538](include--span_1000--code_800e9538)
 - Used By: none
 - Related Blobs: none

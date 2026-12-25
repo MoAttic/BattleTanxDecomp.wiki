@@ -40,6 +40,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [abi](include--PR--abi), [mapped_data](include--game--mapped_data), [bt_span_1000_code_800a9fc4](include--shared--bt_span_1000_code_800a9fc4)
+- Uses: [abi](include--PR--abi), [mapped_data](include--game--mapped_data), [bt_gfx](include--shared--bt_gfx), [bt_span_1000_code_800a9fc4](include--shared--bt_span_1000_code_800a9fc4)
 - Used By: none
 - Related Blobs: none

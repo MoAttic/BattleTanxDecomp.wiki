@@ -40,6 +40,6 @@ No docblock yet.
 
 ## Related
 
-- Uses: [sys_80076000](include--game--sys_80076000)
+- Uses: [abi](include--PR--abi), [sys_80076000](include--game--sys_80076000)
 - Used By: none
 - Related Blobs: none
