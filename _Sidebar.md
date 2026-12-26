@@ -27,6 +27,7 @@
   - game
     - [ai_commands](include--game--ai_commands)
     - [billboard](include--game--billboard)
+    - [data_records](include--game--data_records)
     - [depth_samples](include--game--depth_samples)
     - [effect_colors](include--game--effect_colors)
     - [frame_lists](include--game--frame_lists)

@@ -286,6 +286,17 @@ Page: [billboard](include--game--billboard)
 - [billboard struct BillboardItem](include--game--billboard#struct-billboarditem): No docblock yet.
 - [billboard struct BillboardGroup](include--game--billboard#struct-billboardgroup): No docblock yet.
 
+## include/game/data_records.h
+
+Page: [data_records](include--game--data_records)
+
+- [data_records struct RuleTerm](include--game--data_records#struct-ruleterm): No docblock yet.
+- [data_records struct Rule](include--game--data_records#struct-rule): No docblock yet.
+- [data_records struct AiPlay](include--game--data_records#struct-aiplay): No docblock yet.
+- [data_records struct StageRecord](include--game--data_records#struct-stagerecord): No docblock yet.
+- [data_records struct EffectProfileRecord](include--game--data_records#struct-effectprofilerecord): No docblock yet.
+- [data_records struct SelectionEntry](include--game--data_records#struct-selectionentry): No docblock yet.
+
 ## include/game/depth_samples.h
 
 Page: [depth_samples](include--game--depth_samples)

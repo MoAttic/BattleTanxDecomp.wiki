@@ -25,5 +25,5 @@ None.
 ## Related
 
 - Uses: none
-- Used By: [sys_80076000](include--game--sys_80076000), [frame_matrix_lists](src--game--sys_80076000--frame_matrix_lists), [frame_system_init](src--game--sys_80076000--frame_system_init), [game_state_resolve](src--game--sys_80076000--game_state_resolve)
+- Used By: [data_records](include--game--data_records), [sys_80076000](include--game--sys_80076000), [frame_matrix_lists](src--game--sys_80076000--frame_matrix_lists), [frame_system_init](src--game--sys_80076000--frame_system_init), [game_state_resolve](src--game--sys_80076000--game_state_resolve)
 - Related Blobs: none
