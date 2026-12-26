@@ -295,6 +295,8 @@ Page: [data_records](include--game--data_records)
 - [data_records struct AiPlay](include--game--data_records#struct-aiplay): No docblock yet.
 - [data_records struct StageRecord](include--game--data_records#struct-stagerecord): No docblock yet.
 - [data_records struct EffectProfileRecord](include--game--data_records#struct-effectprofilerecord): No docblock yet.
+- [data_records struct SpawnRequest](include--game--data_records#struct-spawnrequest): No docblock yet.
+- [data_records struct PlacementSpot](include--game--data_records#struct-placementspot): No docblock yet.
 - [data_records struct SelectionEntry](include--game--data_records#struct-selectionentry): No docblock yet.
 - [data_records struct HudIcon](include--game--data_records#struct-hudicon): No docblock yet.
 - [data_records struct StageImage](include--game--data_records#struct-stageimage): No docblock yet.
